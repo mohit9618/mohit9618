@@ -31,10 +31,10 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h3>🚀</h3><b>Shipped</b><br /><sub>An AI resume SaaS and a<br />contest-tracking dashboard</sub></td>
-    <td align="center" width="25%"><h3>🛠️</h3><b>Building</b><br /><sub>Multi-agent AI workflows<br />with LangGraph</sub></td>
-    <td align="center" width="25%"><h3>🔬</h3><b>Exploring</b><br /><sub>RAG, tool calling and<br />stateful agents</sub></td>
-    <td align="center" width="25%"><h3>🧩</h3><b>Practising</b><br /><sub>DSA and competitive<br />programming</sub></td>
+    <td align="center" width="25%"><h3></h3><b>Shipped</b><br /><sub>An AI resume SaaS and a<br />contest-tracking dashboard</sub></td>
+    <td align="center" width="25%"><h3></h3><b>Building</b><br /><sub>Multi-agent AI workflows<br />with LangGraph</sub></td>
+    <td align="center" width="25%"><h3></h3><b>Exploring</b><br /><sub>RAG, tool calling and<br />stateful agents</sub></td>
+    <td align="center" width="25%"><h3></h3><b>Practising</b><br /><sub>DSA and competitive<br />programming</sub></td>
   </tr>
 </table>
 
@@ -42,14 +42,6 @@
 
 <h2 align="center">✦ &nbsp;Featured Projects&nbsp; ✦</h2>
 
-<p align="center">
-  <a href="https://github.com/mohit9618/CodeCrew"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mohit9618&repo=CodeCrew&hide_border=false&border_color=3d3420&border_radius=10&bg_color=0a0e14&title_color=C9A227&icon_color=C9A227&text_color=c9d1d9" alt="CodeCrew" /></a>
-  <a href="https://github.com/mohit9618/DevGenome---AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mohit9618&repo=DevGenome---AI&hide_border=false&border_color=3d3420&border_radius=10&bg_color=0a0e14&title_color=C9A227&icon_color=C9A227&text_color=c9d1d9" alt="DevGenome AI" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/mohit9618/CP-Tracker"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mohit9618&repo=CP-Tracker&hide_border=false&border_color=3d3420&border_radius=10&bg_color=0a0e14&title_color=C9A227&icon_color=C9A227&text_color=c9d1d9" alt="CP Tracker" /></a>
-  <a href="https://github.com/mohit9618/Chatbot-LangGraph"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mohit9618&repo=Chatbot-LangGraph&hide_border=false&border_color=3d3420&border_radius=10&bg_color=0a0e14&title_color=C9A227&icon_color=C9A227&text_color=c9d1d9" alt="GupShup AI" /></a>
-</p>
 
 <table>
   <tr>
@@ -105,16 +97,7 @@
 
 <br />
 
-<h2 align="center">✦ &nbsp;In Numbers&nbsp; ✦</h2>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohit9618&show_icons=true&rank_icon=github&hide_border=false&border_color=3d3420&border_radius=10&bg_color=0a0e14&title_color=C9A227&icon_color=C9A227&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohit9618&layout=compact&hide_border=false&border_color=3d3420&border_radius=10&bg_color=0a0e14&title_color=C9A227&icon_color=C9A227&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohit9618&bg_color=0a0e14&color=C9A227&line=C9A227&point=F5E6B3&area=true&area_color=C9A227&hide_border=true&title_color=C9A227" alt="Contribution activity" />
-</p>
 
 <p align="center">
   <i>Open to collaborating on full stack and AI projects. Find me on <a href="https://www.linkedin.com/in/mohit-jangid0815/">LinkedIn</a>.</i>
