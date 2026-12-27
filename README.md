@@ -31,10 +31,10 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h3></h3><b>Shipped</b><br /><sub>An AI resume SaaS and a<br />contest-tracking dashboard</sub></td>
-    <td align="center" width="25%"><h3></h3><b>Building</b><br /><sub>Multi-agent AI workflows<br />with LangGraph</sub></td>
-    <td align="center" width="25%"><h3></h3><b>Exploring</b><br /><sub>RAG, tool calling and<br />stateful agents</sub></td>
-    <td align="center" width="25%"><h3></h3><b>Practising</b><br /><sub>DSA and competitive<br />programming</sub></td>
+    <td align="center" width="25%"><b>Shipped</b><br /><sub>An AI resume SaaS and a<br />contest-tracking dashboard</sub></td>
+    <td align="center" width="25%"><<b>Building</b><br /><sub>Multi-agent AI workflows<br />with LangGraph</sub></td>
+    <td align="center" width="25%"><b>Exploring</b><br /><sub>RAG, tool calling and<br />stateful agents</sub></td>
+    <td align="center" width="25%"><b>Practising</b><br /><sub>DSA and competitive<br />programming</sub></td>
   </tr>
 </table>
 
